@@ -22,9 +22,10 @@
   main { max-width: 46rem; margin: 0 auto; padding: 24px 16px 64px; }
   h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 4px; }
   h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; color: var(--accent); }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
   p, li { overflow-wrap: anywhere; }
   .meta { color: var(--muted); margin: 0 0 1rem; }
-  .lang { display: flex; gap: 8px; margin: 0 0 24px; }
+  .lang { display: flex; gap: 8px; margin: 0 0 24px; flex-wrap: wrap; }
   .lang a {
     padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px;
     color: var(--fg); text-decoration: none; background: var(--card);
@@ -33,20 +34,24 @@
   a { color: var(--accent); }
   address { font-style: normal; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
   section.policy + section.policy { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .terms { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 16px 12px; }
 </style>
 </head>
 <body>
 <main>
 
+
 <nav class="lang" aria-label="Sprache / Language">
   <a href="#de" hreflang="de">Deutsch</a>
+  <a href="#beitrag-bedingungen" hreflang="de">Bedingungen für Foto-Beiträge</a>
   <a href="#en" hreflang="en">English</a>
+  <a href="#contribution-terms" hreflang="en">Photo contribution terms</a>
 </nav>
 
 <!-- ============================== DEUTSCH ============================== -->
 <section class="policy" id="de" lang="de">
 <h1>Datenschutzerklärung für die App „Euro Coin Counter“</h1>
-<p class="meta">Stand: 21. November 2026</p>
+<p class="meta">Stand: 27. November 2026</p>
 
 <h2>1. Verantwortlicher</h2>
 <address>
@@ -63,7 +68,7 @@ E-Mail: <a href="mailto:g.kulling02@gmail.com">g.kulling02@gmail.com</a>
   <li>Das Zählen der Münzen geschieht <strong>vollständig auf deinem Handy</strong>. Fotos werden von einem Modell in der App ausgewertet und <strong>nicht hochgeladen</strong>.</li>
   <li>Die App hat <strong>kein Benutzerkonto, keine Analyse-Tools, keine Werbung und kein Crash-Reporting-SDK</strong>.</li>
   <li>Deine Zählungen und Sparziele werden <strong>nur auf deinem Handy</strong> gespeichert.</li>
-  <li>Die App sendet selbst keine Daten an uns.</li>
+  <li>Fotos verlassen dein Handy <strong>nur</strong>, wenn du „Fotos zur Verbesserung des Modells beitragen“ einschaltest, den <a href="#beitrag-bedingungen">Bedingungen für Foto-Beiträge</a> zustimmst <strong>und</strong> für ein bestimmtes Foto auf „Senden“ tippst (Abschnitt 4). Beigetragene Fotos stellst du unter die <strong>CC0-Lizenz</strong> zur Verfügung; sie werden <strong>dauerhaft</strong> aufbewahrt und können <strong>auch kommerziell</strong> genutzt werden.</li>
 </ul>
 
 <h2>3. Daten, die nur auf deinem Handy verarbeitet werden</h2>
@@ -73,32 +78,87 @@ E-Mail: <a href="mailto:g.kulling02@gmail.com">g.kulling02@gmail.com</a>
 <p><strong>Zählungen, Sparziele und Einstellungen.</strong> Gespeicherte Zählungen (Anzahlen, optionale Namen, Datum und Uhrzeit, Sparziele) und deine Einstellungen werden auf deinem Handy gespeichert. Wenn du die Android-Sicherung in dein Google-Konto nutzt, kann Android die Zählungen und allgemeinen Einstellungen in diese Sicherung aufnehmen; diese Sicherung ist ein Dienst von Google und verschlüsselt. Dasselbe gilt, wenn du Daten direkt auf ein neues Handy überträgst. Du kannst die Sicherung in den Einstellungen deines Handys ausschalten. Wir haben darauf keinen Zugriff.</p>
 <p><strong>Teilen.</strong> Wenn du eine Zählung teilst, übergibt die App einen Text (Name, Anzahlen, Summe und ggf. Sparziel) an die App, die du im Teilen-Menü auswählst. Das geschieht nur, wenn du es selbst auslöst.</p>
 <p><strong>Exportieren.</strong> Wenn du eine Zählung als PDF oder CSV exportierst, speichert die App die Datei (Name, Anzahlen, Summe, Datum der letzten Änderung und ggf. Sparziel) an dem Ort, den du im Speichern-Dialog von Android auswählst. Wählst du dort einen Cloud-Speicher, gelten dessen Bedingungen; wir erhalten die Datei nicht.</p>
-<p><strong>Internet-Berechtigung.</strong> Die App enthält die Internet-Berechtigung und Bibliotheken für spätere, optionale Funktionen (Werbung, Kauf, Foto-Spende). In dieser Version werden sie nicht gestartet; das Zählen funktioniert ohne Internet.</p>
+<p><strong>Internet-Berechtigung.</strong> Die App nutzt das Internet nur für das freiwillige Beitragen von Fotos (Abschnitt 4). Sie enthält außerdem Bibliotheken für spätere, optionale Funktionen (Werbung, Kauf), die in dieser Version nicht gestartet werden. Das Zählen funktioniert ohne Internet.</p>
 
-<h2>4. Google Play</h2>
+<h2 id="fotos-beitragen">4. Freiwilliges Beitragen von Fotos</h2>
+<p>Du kannst helfen, die Münzerkennung zu verbessern, indem du Fotos deiner Scans an uns sendest. Das ist <strong>vollständig freiwillig</strong>; die App funktioniert ohne Einschränkung auch ohne.</p>
+<p><strong>Wie es funktioniert.</strong> Die Funktion ist <strong>standardmäßig aus</strong>. Du schaltest sie unter Einstellungen → „Fotos zur Verbesserung des Modells beitragen“ ein und stimmst dabei den <a href="#beitrag-bedingungen">Bedingungen für Foto-Beiträge</a> (Teil B) zu. Auch dann wird nichts automatisch gesendet: Jedes Foto wird dir vorher gezeigt und nur gesendet, wenn du auf „Senden“ tippst. Du kannst ein Foto direkt nach dem Scan senden oder später aus einem aufbewahrten Scan.</p>
+<p><strong>Was pro Foto gesendet wird</strong></p>
+<ul>
+  <li>Das Foto, zuerst auf deinem Handy als neue Kopie gespeichert. Dabei werden alle Metadaten wie Standort (GPS), Aufnahmezeit, Kameramodell und Seriennummern entfernt. Das Bild wird auf höchstens 2560 Pixel an der langen Seite verkleinert.</li>
+  <li>Eine kleine Textdatei mit: App-Version, Modellversion, den von der App gefundenen Münzen (Positionen, Münzwerte, Konfidenz), deinen Korrekturen daran (Münzen, deren Wert du geändert oder die du entfernt hast), deinen korrigierten Anzahlen sowie der Version der Bedingungen, denen du zugestimmt hast, und der Lizenz (CC0 1.0).</li>
+  <li>Die Dateinamen bestehen aus einem zufälligen Sitzungscode und einer Nummer (zum Beispiel <code>s7f3k2p9x4ma_03.jpg</code>), nicht aus Datum oder Uhrzeit.</li>
+  <li><strong>Keine Kennung.</strong> Die App sendet die Dateien ohne Benutzer-, Geräte- oder Installationskennung direkt in einen gemeinsamen Datenbestand. Fotos derselben Sitzung tragen denselben zufälligen Sitzungscode; daraus lässt sich nicht ablesen, von wem sie stammen.</li>
+  <li>Wie bei jeder Internetverbindung verarbeitet Google deine <strong>IP-Adresse</strong>, um die Daten zu übertragen. Damit nur die echte App hochladen kann, prüft Googles <strong>App Check / Play Integrity</strong> die App und das Gerät; dabei entsteht ein technisches Token, das nicht dazu dient, dich zu identifizieren.</li>
+</ul>
+<p><strong>Bitte keine persönlichen Inhalte.</strong> Fotografiere nur Münzen. Achte darauf, dass auf dem Foto keine Personen (auch keine Gesichter, Hände mit Ringen oder Tattoos), Ausweise, Karten, Briefe, Bildschirme, Kennzeichen oder andere Dinge zu sehen sind, die dich oder andere erkennbar machen.</p>
+<p><strong>Zwecke.</strong> Die Fotos und Textdateien werden verwendet, um Modelle zur Erkennung von Münzen und Geld zu trainieren, zu testen und zu verbessern – für diese App und für andere Produkte und Dienste, auch kommerzielle. Sie können als Datensatz veröffentlicht, weitergegeben, lizenziert oder verkauft werden. Grundlage dafür ist die CC0-Lizenz, unter die du beigetragene Fotos stellst (Teil B).</p>
+<p><strong>Keine Zuordnung zu dir.</strong> Beiträge werden von Anfang an anonym gespeichert: Wir erhalten weder deinen Namen noch eine Kennung deines Geräts oder deiner Installation und können deshalb nicht feststellen, welche Fotos von dir stammen.</p>
+<p><strong>Speicherdauer.</strong> Beigetragene Fotos und Textdateien werden <strong>unbegrenzt</strong> aufbewahrt.</p>
+<p><strong>Rechtsgrundlagen.</strong> Das Hochladen, Speichern und Verwenden der Fotos ist für die Vereinbarung erforderlich, die du mit der Zustimmung zu den Bedingungen für Foto-Beiträge und dem Tippen auf „Senden“ schließt (Art. 6 Abs. 1 lit. b DSGVO). Die Prüfung durch App Check und die Verarbeitung der IP-Adresse bei der Übertragung beruhen auf unserem berechtigten Interesse, nur Beiträge der echten App anzunehmen und den Datenbestand vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO). Sind auf einem Foto entgegen Teil B doch personenbezogene Daten zu sehen, verarbeiten wir sie auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO nur, bis wir sie entdecken oder du uns darauf hinweist, und löschen sie dann (siehe unten).</p>
+<p><strong>Auftragsverarbeiter und Speicherort.</strong> Google Firebase (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland) speichert die Daten in unserem Auftrag nach den Firebase-Bedingungen zur Auftragsverarbeitung in einem Google-Cloud-Rechenzentrum in der EU (europe-west3, Frankfurt, Deutschland). Google kann für Support und Sicherheit aus anderen Ländern auf Daten zugreifen; Grundlage sind die EU-Standardvertragsklauseln bzw. das EU-US Data Privacy Framework. Beiträge können wir zusätzlich bei anderen Speicher- oder Rechendiensten (zum Beispiel für das Training) ablegen und, wie in Teil B beschrieben, an Dritte weitergeben oder veröffentlichen.</p>
+<p><strong>Beenden und Löschen.</strong></p>
+<ul>
+  <li>Schalte die Einstellung aus: Es werden ab sofort keine Fotos mehr gesendet.</li>
+  <li><strong>Gesendet ist gesendet.</strong> Weil Beiträge ohne Bezug zu dir gespeichert werden, können wir sie dir nicht zuordnen und deshalb nicht auf Wunsch löschen (Art. 11 DSGVO). Ein Anspruch auf Löschung oder Rücknahme besteht nicht, und die CC0-Lizenz bleibt bestehen (Teil B). Prüfe deshalb jedes Foto, bevor du auf „Senden“ tippst.</li>
+  <li><strong>Ausnahme: persönliche Inhalte.</strong> Ist auf einem beigetragenen Foto etwas zu sehen, das eine Person erkennbar macht (zum Beispiel ein Gesicht, ein Name, eine Adresse, ein Ausweis), schreib uns an die Adresse in Abschnitt 1 und beschreibe das Foto (ungefähres Datum, was darauf zu sehen ist). Wir suchen es und löschen es aus unserem Datenbestand. Bereits veröffentlichte oder an Dritte weitergegebene Kopien können wir nicht in jedem Fall zurückholen; wir entfernen das Foto aber aus künftigen Veröffentlichungen und informieren, soweit möglich, die Empfänger (Art. 17 Abs. 2, Art. 19 DSGVO).</li>
+</ul>
+<p><strong>Alter.</strong> Du musst mindestens 18 Jahre alt sein, um Fotos beizutragen.</p>
+
+<h2>5. Google Play</h2>
 <p>Die App wird über Google Play vertrieben. Google verarbeitet Daten, wenn du die App installierst und aktualisierst (siehe die Datenschutzerklärung von Google: <a href="https://policies.google.com/privacy?hl=de">policies.google.com/privacy</a>). Google stellt uns zusammengefasste Statistiken sowie anonymisierte Absturz- und Leistungsberichte (Android Vitals) zur Verfügung; Daten, die dich identifizieren, erhalten wir nicht.</p>
 
-<h2>5. Feedback per E-Mail</h2>
+<h2>6. Feedback per E-Mail</h2>
 <p>Wenn du „Feedback senden“ nutzt, öffnet sich deine E-Mail-App mit einem vorausgefüllten Entwurf, der die App-Version und Build-Nummer, Hersteller und Modell des Geräts sowie Android-Version und API-Level enthält. Es wird nichts gesendet, solange du die E-Mail nicht selbst abschickst. Wir verwenden deine E-Mail-Adresse, deine Nachricht und diese Angaben nur, um dir zu antworten und Fehler zu beheben (Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist die Beantwortung von Anfragen und die Verbesserung der App), und löschen sie, sobald die Sache erledigt ist, soweit wir sie nicht gesetzlich aufbewahren müssen.</p>
 
-<h2>6. Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Schreib dazu an die Adresse in Abschnitt 1.</p>
+<h2>7. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Eine Einwilligung kannst du jederzeit widerrufen (Art. 7 Abs. 3). Schreib dazu an die Adresse in Abschnitt 1. Für beigetragene Fotos gelten die Besonderheiten aus Abschnitt 4: Sie werden ohne Bezug zu einer Person gespeichert (Art. 11 DSGVO); Fotos mit persönlichen Inhalten löschen wir auf Hinweis.</p>
 <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, zum Beispiel bei der Behörde deines Wohnorts oder bei der für uns zuständigen Behörde: Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel, <a href="https://www.datenschutzzentrum.de">www.datenschutzzentrum.de</a>.</p>
 
-<h2>7. Kinder</h2>
-<p>Die App richtet sich nicht an Kinder.</p>
+<h2>8. Kinder und Jugendliche</h2>
+<p>Die App richtet sich nicht an Kinder. Das Beitragen von Fotos ist erst ab 18 Jahren erlaubt.</p>
 
-<h2>8. Änderungen</h2>
-<p>Wir passen diese Datenschutzerklärung an, wenn sich die App ändert, zum Beispiel wenn neue Funktionen hinzukommen. Funktionen, bei denen Daten dein Handy verlassen, führen wir nur zusammen mit einer aktualisierten Datenschutzerklärung ein. Die aktuelle Fassung ist immer in der App erreichbar (Einstellungen → Datenschutzerklärung).</p>
+<h2>9. Änderungen</h2>
+<p>Wir passen diese Datenschutzerklärung an, wenn sich die App ändert, zum Beispiel wenn neue Funktionen hinzukommen. Funktionen, bei denen Daten dein Handy verlassen, führen wir nur zusammen mit einer aktualisierten Datenschutzerklärung ein. Ändern sich die Bedingungen für Foto-Beiträge, fragt die App dich erneut nach deiner Zustimmung, bevor du weitere Fotos sendest; für bereits gesendete Fotos gelten die Bedingungen, denen du beim Senden zugestimmt hast. Die aktuelle Fassung ist immer in der App erreichbar (Einstellungen → Datenschutzerklärung).</p>
 
-<h2>9. Diese Webseite</h2>
+<h2>10. Diese Webseite</h2>
 <p>Diese Seite wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse, Datum und Uhrzeit sowie Browser-Angaben in Server-Logs, um die Seite auszuliefern und abzusichern (Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA übermittelt werden; GitHub stützt solche Übermittlungen nach eigenen Angaben auf das EU-US Data Privacy Framework und Standardvertragsklauseln. Details: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Die Seite selbst setzt keine Cookies und lädt keine Schriften, Skripte oder Tracker von anderen Servern.</p>
+
+<h2 id="beitrag-bedingungen">Teil B: Bedingungen für Foto-Beiträge</h2>
+<p class="meta">Version 1, gültig ab 27. November 2026</p>
+<div class="terms">
+<h3>B1. Geltung</h3>
+<p>Diese Bedingungen gelten für jedes Foto und jede zugehörige Textdatei, die du mit der App an uns sendest („Beitrag“). Du stimmst ihnen zu, wenn du das Beitragen in den Einstellungen einschaltest, und bestätigst sie mit jedem Tippen auf „Senden“. Ohne Zustimmung kannst du die App uneingeschränkt nutzen; nur das Beitragen ist dann nicht möglich. Du erhältst für Beiträge keine Vergütung.</p>
+
+<h3>B2. Voraussetzungen</h3>
+<p>Du bist mindestens 18 Jahre alt. Du hast das Foto selbst aufgenommen oder darfst es unter den Bedingungen von B3 freigeben. Auf dem Foto sind keine Personen und keine Inhalte zu sehen, die dich oder andere erkennbar machen (zum Beispiel Gesichter, Namen, Adressen, Ausweise, Karten, Briefe, Bildschirme, Kennzeichen), und keine Inhalte, deren Weitergabe gegen Gesetze oder Rechte Dritter verstößt.</p>
+
+<h3>B3. Lizenz: CC0 1.0</h3>
+<p>Du stellst jeden Beitrag unter die <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.de">Creative-Commons-Lizenz CC0 1.0 Universell</a> (<a href="https://creativecommons.org/publicdomain/zero/1.0/legalcode.de">rechtsverbindlicher Text</a>). Damit verzichtest du, soweit gesetzlich möglich, auf alle deine Urheber- und Leistungsschutzrechte an dem Beitrag. Soweit ein Verzicht nach deutschem Recht nicht möglich ist (etwa beim Urheberpersönlichkeitsrecht), räumst du nach Abschnitt 3 von CC0 jedermann ein unentgeltliches, unwiderrufliches, nicht ausschließliches, weltweites und zeitlich unbegrenztes Recht ein, den Beitrag auf jede Art zu nutzen, und verzichtest, soweit möglich, darauf, deine Rechte geltend zu machen.</p>
+<p>Das bedeutet insbesondere: Wir – und jeder andere, der den Beitrag erhält – dürfen ihn ohne Namensnennung und ohne Vergütung speichern, vervielfältigen, bearbeiten (zum Beispiel zuschneiden oder neu beschriften), zum Training und Test von Modellen verwenden, veröffentlichen, weitergeben, lizenzieren und verkaufen, <strong>auch für kommerzielle Zwecke</strong>.</p>
+<p>Rechte an den abgebildeten Münzmotiven selbst liegen nicht bei dir und werden von dieser Lizenz nicht erfasst.</p>
+
+<h3>B4. Dauer, keine Rücknahme</h3>
+<p>Beiträge werden <strong>unbegrenzt</strong> aufbewahrt. Die Lizenz nach B3 ist <strong>unwiderruflich</strong>. Da Beiträge von Anfang an ohne Bezug zu dir gespeichert werden (Abschnitt 4 der Datenschutzerklärung), hast du keinen Anspruch auf Löschung oder Herausgabe deiner Beiträge. Davon ausgenommen sind Beiträge, auf denen persönliche Informationen zu sehen sind: Diese löschen wir auf deinen Hinweis (Abschnitt 4). Zwingende gesetzliche Rechte bleiben unberührt.</p>
+
+<h3>B5. Keine Pflicht zur Nutzung</h3>
+<p>Wir sind nicht verpflichtet, Beiträge zu verwenden oder zu veröffentlichen. Wir dürfen Beiträge jederzeit ohne Angabe von Gründen ablehnen oder löschen, insbesondere wenn sie gegen B2 verstoßen.</p>
+
+<h3>B6. Haftung</h3>
+<p>Du stehst dafür ein, dass die Voraussetzungen in B2 erfüllt sind. Wir haften dir gegenüber für Vorsatz und grobe Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit unbeschränkt; im Übrigen ist unsere Haftung im Zusammenhang mit Beiträgen ausgeschlossen, soweit gesetzlich zulässig.</p>
+
+<h3>B7. Änderungen dieser Bedingungen</h3>
+<p>Ändern sich diese Bedingungen, gelten die neuen nur für Beiträge, die du sendest, nachdem du ihnen in der App zugestimmt hast.</p>
+
+<h3>B8. Recht und Sprache</h3>
+<p>Es gilt deutsches Recht. Wenn du Verbraucher bist und deinen gewöhnlichen Aufenthalt in einem anderen Staat hast, bleiben dir die zwingenden Verbraucherschutzvorschriften dieses Staates erhalten. Die deutsche Fassung ist maßgeblich; die englische Fassung dient der Information.</p>
+</div>
 </section>
 
 <!-- ============================== ENGLISH ============================== -->
 <section class="policy" id="en" lang="en">
 <h1>Privacy policy for the app “Euro Coin Counter”</h1>
-<p class="meta">Last updated: 21 November 2026</p>
+<p class="meta">Last updated: 27 November 2026. This English version is for information; the German version is binding.</p>
 
 <h2>1. Who is responsible</h2>
 <address>
@@ -115,7 +175,7 @@ Email: <a href="mailto:g.kulling02@gmail.com">g.kulling02@gmail.com</a>
   <li>Counting coins happens <strong>entirely on your phone</strong>. Photos are analysed by a model inside the app and are <strong>not uploaded</strong>.</li>
   <li>The app has <strong>no user account, no analytics, no ads and no crash-reporting SDK</strong>.</li>
   <li>Your tallies and savings goals are stored <strong>only on your phone</strong>.</li>
-  <li>The app itself does not send any data to us.</li>
+  <li>Photos leave your phone <strong>only</strong> if you switch on “Contribute photos to improve the model”, accept the <a href="#contribution-terms">photo contribution terms</a> <strong>and</strong> press “Send” for a specific photo (section 4). You release contributed photos under the <strong>CC0 licence</strong>; they are kept <strong>indefinitely</strong> and may be used <strong>commercially</strong>.</li>
 </ul>
 
 <h2>3. Data processed on your phone only</h2>
@@ -125,26 +185,81 @@ Email: <a href="mailto:g.kulling02@gmail.com">g.kulling02@gmail.com</a>
 <p><strong>Tallies, savings goals and settings.</strong> Saved tallies (numbers, optional names, date and time, savings goals) and your settings are stored on your phone. If you use Android’s backup to your Google account, Android may include the tallies and general settings in that backup; this backup is a Google service and is encrypted. The same applies when you transfer data directly to a new phone. You can switch backup off in your phone’s settings. We have no access to it.</p>
 <p><strong>Sharing.</strong> If you share a tally, the app hands a text (name, counts, total and savings goal if set) to the app you choose in the share menu. This only happens when you start it yourself.</p>
 <p><strong>Export.</strong> If you export a tally as a PDF or CSV file, the app saves the file (name, counts, total, date of the last change and savings goal if set) where you choose in Android’s save dialog. If you choose a cloud storage there, its terms apply; we do not receive the file.</p>
-<p><strong>Internet permission.</strong> The app has the internet permission and libraries for later, optional features (ads, purchase, photo contribution). In this version they are not started; counting works without internet.</p>
+<p><strong>Internet permission.</strong> The app uses the internet only for voluntary photo contribution (section 4). It also contains libraries for later, optional features (ads, purchase) that are not started in this version. Counting works without internet.</p>
 
-<h2>4. Google Play</h2>
+<h2 id="contributing-photos">4. Voluntary photo contribution</h2>
+<p>You can help improve coin recognition by sending us photos of your scans. This is <strong>entirely voluntary</strong>; the app works fully without it.</p>
+<p><strong>How it works.</strong> The feature is <strong>off by default</strong>. You switch it on in Settings → “Contribute photos to improve the model” and accept the <a href="#contribution-terms">photo contribution terms</a> (part B). Even then, nothing is sent automatically: each photo is shown to you first and is sent only when you press “Send”. You can send a photo right after the scan or later from a kept scan.</p>
+<p><strong>What is sent per photo</strong></p>
+<ul>
+  <li>The photo, saved as a new copy on your phone first. This removes all metadata such as location (GPS), time of capture, camera model and serial numbers. The image is reduced to at most 2560 pixels on its long side.</li>
+  <li>A small text file with: app version, model version, the coins the app found (positions, denominations, confidence), your corrections to them (coins whose denomination you changed or that you removed), your corrected counts, the version of the terms you accepted and the licence (CC0 1.0).</li>
+  <li>File names consist of a random session code and a number (for example <code>s7f3k2p9x4ma_03.jpg</code>), not the date or time.</li>
+  <li><strong>No identifier.</strong> The app sends the files straight into a shared collection without any user, device or installation identifier. Photos from the same session carry the same random session code; it does not reveal who sent them.</li>
+  <li>As with any internet connection, your <strong>IP address</strong> is processed by Google to transmit the data. To make sure that only the genuine app can upload, Google’s <strong>App Check / Play Integrity</strong> checks the app and the device; this produces a technical token and is not used to identify you.</li>
+</ul>
+<p><strong>Please no personal content.</strong> Photograph only coins. Make sure the photo shows no people (including faces, or hands with rings or tattoos), ID cards, bank cards, letters, screens, licence plates or anything else that could identify you or others.</p>
+<p><strong>Purposes.</strong> The photos and text files are used to train, test and improve models that recognise coins and money – for this app and for other products and services, including commercial ones. They may be published as a dataset, passed on, licensed or sold. This rests on the CC0 licence under which you release contributed photos (part B).</p>
+<p><strong>No link to you.</strong> Contributions are stored anonymously from the start: we receive neither your name nor an identifier of your device or installation, so we cannot tell which photos came from you.</p>
+<p><strong>Retention.</strong> Contributed photos and text files are kept <strong>indefinitely</strong>.</p>
+<p><strong>Legal bases.</strong> Uploading, storing and using the photos is necessary for the agreement you enter by accepting the photo contribution terms and pressing “Send” (Art. 6(1)(b) GDPR). The App Check verification and processing the IP address during transmission are based on our legitimate interest in accepting contributions only from the genuine app and protecting the collection from abuse (Art. 6(1)(f) GDPR). If, contrary to part B, a photo does show personal data, we process it under Art. 6(1)(f) GDPR only until we notice it or you tell us, and then delete it (see below).</p>
+<p><strong>Processor and location.</strong> Google Firebase (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) stores the data on our behalf under the Firebase data processing terms in a Google Cloud data centre in the EU (europe-west3, Frankfurt, Germany). Google may access data from other countries for support and security under the EU Standard Contractual Clauses / the EU–US Data Privacy Framework. We may also keep contributions with other storage or computing services (for example for training) and pass them on or publish them as described in part B.</p>
+<p><strong>Stopping and deleting.</strong></p>
+<ul>
+  <li>Switch the setting off: no more photos are sent from then on.</li>
+  <li><strong>Sent is sent.</strong> Because contributions are stored without any link to you, we cannot attribute them to you and therefore cannot delete them on request (Art. 11 GDPR). There is no right to deletion or withdrawal, and the CC0 licence remains (part B). So please check each photo before you press “Send”.</li>
+  <li><strong>Exception: personal content.</strong> If a contributed photo shows something that identifies a person (for example a face, a name, an address, an ID card), write to us at the address in section 1 and describe the photo (approximate date, what it shows). We will find it and delete it from our collection. We cannot always recall copies that were already published or passed on, but we remove the photo from future releases and, where possible, inform the recipients (Art. 17(2), Art. 19 GDPR).</li>
+</ul>
+<p><strong>Age.</strong> You must be at least 18 years old to contribute photos.</p>
+
+<h2>5. Google Play</h2>
 <p>The app is distributed through Google Play. Google processes data when you install and update it (see Google’s privacy policy: <a href="https://policies.google.com/privacy?hl=en">policies.google.com/privacy</a>). Google provides us with aggregated statistics and anonymised crash and performance reports (Android vitals); we do not receive data that identifies you.</p>
 
-<h2>5. Feedback by email</h2>
+<h2>6. Feedback by email</h2>
 <p>If you use “Send feedback”, your email app opens with a prefilled draft containing the app version and build number, the device maker and model, and the Android version and API level. Nothing is sent unless you send the email yourself. We use your email address, your message and these details only to answer you and fix problems (Art. 6(1)(f) GDPR, our legitimate interest in answering requests and improving the app) and delete them when the matter is settled, unless we must keep them by law.</p>
 
-<h2>6. Your rights</h2>
-<p>You have the right to access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21). You can withdraw consent at any time (Art. 7(3)). To exercise these rights, write to the address in section 1.</p>
+<h2>7. Your rights</h2>
+<p>You have the right to access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and to object (Art. 21). You can withdraw consent at any time (Art. 7(3)). To exercise these rights, write to the address in section 1. For contributed photos, section 4 applies: they are stored without any link to a person (Art. 11 GDPR); photos with personal content are deleted when you tell us.</p>
 <p>You also have the right to lodge a complaint with a data protection supervisory authority, for example the one where you live or the authority responsible for us: Unabhängiges Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel, Germany, <a href="https://www.datenschutzzentrum.de">www.datenschutzzentrum.de</a>.</p>
 
-<h2>7. Children</h2>
-<p>The app is not directed at children.</p>
+<h2>8. Children and young people</h2>
+<p>The app is not directed at children. Contributing photos is only allowed from the age of 18.</p>
 
-<h2>8. Changes</h2>
-<p>We update this policy when the app changes, for example when new features are added. Features that send data off your phone only ship together with an updated policy. The current version is always available in the app (Settings → Privacy policy).</p>
+<h2>9. Changes</h2>
+<p>We update this policy when the app changes, for example when new features are added. Features that send data off your phone only ship together with an updated policy. If the photo contribution terms change, the app asks for your agreement again before you send more photos; photos already sent remain under the terms you accepted when sending them. The current version is always available in the app (Settings → Privacy policy).</p>
 
-<h2>9. This website</h2>
+<h2>10. This website</h2>
 <p>This page is served by GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you open it, GitHub processes technically necessary data such as your IP address, date and time and browser details in server logs to deliver and secure the page (Art. 6(1)(f) GDPR). Data may be transferred to the USA; according to GitHub, such transfers rely on the EU–US Data Privacy Framework and Standard Contractual Clauses. Details: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The page itself sets no cookies and loads no fonts, scripts or trackers from other servers.</p>
+
+<h2 id="contribution-terms">Part B: Photo contribution terms</h2>
+<p class="meta">Version 1, valid from 27 November 2026. The German version is binding.</p>
+<div class="terms">
+<h3>B1. Scope</h3>
+<p>These terms apply to every photo and every accompanying text file that you send to us with the app (“contribution”). You accept them when you switch contributing on in Settings, and confirm them each time you press “Send”. Without accepting them you can use the app without restriction; you just cannot contribute. You receive no payment for contributions.</p>
+
+<h3>B2. Requirements</h3>
+<p>You are at least 18 years old. You took the photo yourself or are allowed to release it under B3. The photo shows no people and nothing that could identify you or others (for example faces, names, addresses, ID cards, bank cards, letters, screens, licence plates), and nothing whose disclosure would break the law or the rights of others.</p>
+
+<h3>B3. Licence: CC0 1.0</h3>
+<p>You release every contribution under the <a href="https://creativecommons.org/publicdomain/zero/1.0/">Creative Commons CC0 1.0 Universal</a> dedication (<a href="https://creativecommons.org/publicdomain/zero/1.0/legalcode">legal code</a>). This means you waive, as far as the law allows, all your copyright and related rights in the contribution. Where such a waiver is not possible under German law (for example for moral rights), you grant everyone, under section 3 of CC0, a free, irrevocable, non-exclusive, worldwide and unlimited right to use the contribution in any way, and agree, as far as possible, not to assert your rights.</p>
+<p>In particular, we – and anyone else who receives the contribution – may store, copy, edit (for example crop or relabel), use it to train and test models, publish, pass on, license and sell it, without attribution and without payment, <strong>including for commercial purposes</strong>.</p>
+<p>Rights in the coin designs shown are not yours and are not covered by this licence.</p>
+
+<h3>B4. Duration, no withdrawal</h3>
+<p>Contributions are kept <strong>indefinitely</strong>. The licence under B3 is <strong>irrevocable</strong>. Because contributions are stored without any link to you from the start (section 4 of the privacy policy), you have no right to have your contributions deleted or returned. This does not apply to contributions that show personal information: we delete those when you tell us (section 4). Mandatory statutory rights remain unaffected.</p>
+
+<h3>B5. No obligation to use</h3>
+<p>We are not obliged to use or publish contributions. We may reject or delete contributions at any time without giving reasons, in particular if they break B2.</p>
+
+<h3>B6. Liability</h3>
+<p>You are responsible for meeting the requirements in B2. We are liable to you without limitation for intent and gross negligence and for injury to life, body or health; otherwise our liability in connection with contributions is excluded as far as the law permits.</p>
+
+<h3>B7. Changes to these terms</h3>
+<p>If these terms change, the new terms apply only to contributions you send after accepting them in the app.</p>
+
+<h3>B8. Law and language</h3>
+<p>German law applies. If you are a consumer with your habitual residence in another country, the mandatory consumer protection rules of that country continue to apply to you. The German version is binding; the English version is for information.</p>
+</div>
 </section>
 
 </main>
